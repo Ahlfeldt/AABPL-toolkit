@@ -2,9 +2,11 @@
 (c) Gabriel M. Ahlfeldt, Thilo N. H. Albers, Kristian Behrens
 Version 1.0.0, 2025-01
 
+**Please cite the [published Prime Locations article](https://doi.org/10.1257/aeri.20240193) when using any part of the toolkit, including its data, shapefiles, maps, or interactive web tool.** If you use the Python package, also cite the software and report the version used. See [How to cite](#how-to-cite).
+
 ## General description
 
-This toolkit complements Ahlfeldt, Albers, Behrens (2024), who develop a delineation algorithm for ultra-dense employment clusters within cities, which is applied to US MSAs and a sample of Global Cities. 
+This toolkit complements Ahlfeldt, Albers, and Behrens (2026), who develop a delineation algorithm for ultra-dense employment clusters within cities, which is applied to US MSAs and a sample of Global Cities.
 
 This toolkit consists of the following main components:
 - shapefiles of delineated prime locations for 381 US MSAs (all except Puerto Rico) and 125 Global cities
@@ -13,9 +15,7 @@ This toolkit consists of the following main components:
 - An interactive toolkit that allows for a convenient visual impression of delineated prime locations and data download by city
 - A Python version of our delineation algorithm which is flexibly applicable to spatial point pattern data
 
-This toolkit is a complement and not a substitute for the replication directory. For reproduction of the results reported in the article, we refer to the official **replication directory** which is currently under construction.
-
-When using the toolkit in your work, **please cite Ahlfeldt, Albers, Behrens (2024): Prime locations, American Economic Review: Insights, forthcoming.**
+To reproduce the results reported in the article, use the [official replication package](https://doi.org/10.7910/DVN/0CYVYN).
 
 ## Interactive toolkit
 
@@ -45,9 +45,38 @@ Folder | File | Description |
 | [SHAPEFILES/USMSAs](https://github.com/Ahlfeldt/AABPL-toolkit/tree/main/SHAPEFILES/USMSAs) | shape_XXXXX.zip | ZIP archives containing one shapefile of prime locations in the US MSA with CBSA identifier XXXXX. |
 | [SHAPEFILES/USMSAs](https://github.com/Ahlfeldt/AABPL-toolkit/tree/main/SHAPEFILES/USMSAs) | grid_XXXXX.zip| ZIP archives containing one shapefile of a micro-geographic grid for the US MSA with CBSA identifier XXXXX, with data on employment by sector |
 
-## Reference: 
+## How to cite
 
-Gabriel M. Ahlfeldt, Thilo N. H. Albers, Kristian Behrens (2024): Prime locations. American Economic Review: Insights, forthcoming.
+### Article
+
+Ahlfeldt, Gabriel M., Thilo N. H. Albers, and Kristian Behrens (2026). [“Prime Locations.”](https://doi.org/10.1257/aeri.20240193) *American Economic Review: Insights*, 8(3), 374–392.
+
+```bibtex
+@article{AhlfeldtAlbersBehrens2026,
+  author  = {Ahlfeldt, Gabriel M. and Albers, Thilo N. H. and Behrens, Kristian},
+  title   = {Prime Locations},
+  journal = {American Economic Review: Insights},
+  year    = {2026},
+  volume  = {8},
+  number  = {3},
+  pages   = {374--392},
+  doi     = {10.1257/aeri.20240193}
+}
+```
+
+### Python software
+
+Ahlfeldt, Gabriel M., Thilo N. H. Albers, Kristian Behrens, and Max von Mylius (2026). [*AABPL-toolkit-python: A Python Package for Spatial Point-Pattern Analysis and Cluster Delineation*](https://github.com/Ahlfeldt/AABPL-toolkit-python). Computer software.
+
+```bibtex
+@misc{AhlfeldtAlbersBehrensMylius2026,
+  author = {Ahlfeldt, Gabriel M. and Albers, Thilo N. H. and Behrens, Kristian and von Mylius, Max},
+  title  = {{AABPL-toolkit-python}: A Python Package for Spatial Point-Pattern Analysis and Cluster Delineation},
+  year   = {2026},
+  url    = {https://github.com/Ahlfeldt/AABPL-toolkit-python},
+  note   = {Computer software}
+}
+```
 
 ## Acknowledgements
 We thank [Max von Mylius](https://github.com/maximylius) for developing the Python version of our algorithm in this [GitHub repository](https://github.com/Ahlfeldt/AABPL-toolkit-python)

@@ -25,7 +25,7 @@ All data are from 2015. For a more detailed description of the data sources, see
 
 ## Reference: 
 
-Ahlfeldt G., Albers T., Behrens K. (2024): Prime locations. American Economic Review: Insights, forthcoming.
+Ahlfeldt, Gabriel M., Thilo N. H. Albers, and Kristian Behrens (2026). [“Prime Locations.”](https://doi.org/10.1257/aeri.20240193) *American Economic Review: Insights*, 8(3), 374–392.
 
 Bondarenko M., Priyatikanto R., Tejedor-Garavito N., Zhang W., McKeen T., Cunningham A., Woods T., Hilton J., Cihan D., Nosatiuk B., Brinkhoff T., Tatem A., Sorichetta A.. Constrained estimates of 2015-2030 total number of people per grid square at a resolution of 3 arc (approximately 100m at the equator) R2025A version v1. Global Demographic Data Project - Funded by The Bill and Melinda Gates Foundation (INV-045237). WorldPop - School of Geography and Environmental Science, University of Southampton. DOI:10.5258/SOTON/WP00839
  
